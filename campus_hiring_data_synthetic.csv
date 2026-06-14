@@ -1,0 +1,201 @@
+student_id,student_name,department,year_of_passing,company_name,company_sector,date_of_drive,job_role,job_location,hired_status,package_lpa,interview_rounds_cleared,placement_type,internship_status,placement_location_type,selection_process
+S0001,Brandon White,CSE,2022,Wipro,IT,18-02-2022,System Engineer,Bangalore,Hired,17.67,3,Internship Offer,Converted to Full-time,Remote,Aptitude + Tech + HR
+S0002,Donna Stanley,ECE,2024,Deloitte,Core,13-01-2024,System Engineer,Delhi,Not Hired,0,0,Off-Campus,Only Internship,Remote,Tech + HR
+S0003,Robin Sanchez,CIVIL,2022,Amazon,Consulting,26-03-2022,System Engineer,Chennai,Hired,21.29,4,On-Campus,Converted to Full-time,International,Tech + HR
+S0004,Rodney Butler,EEE,2022,TCS,Core,08-02-2021,Software Engineer,Hyderabad,Not Hired,0,0,On-Campus,No Internship,International,Only HR
+S0005,Heather Robinson,IT,2023,EY,Consulting,06-12-2022,System Engineer,Hyderabad,Hired,24.6,5,On-Campus,No Internship,Remote,Only HR
+S0006,Wanda Myers,CIVIL,2025,Accenture,Finance,31-01-2025,Analyst,Chennai,Not Hired,0,0,Off-Campus,Converted to Full-time,International,Tech + HR
+S0007,April Harris,EEE,2023,L&T,Finance,15-02-2023,Consultant,USA,Hired,5.05,5,Internship Offer,No Internship,Remote,Aptitude + Tech + HR
+S0008,Carol Hill,ECE,2025,Deloitte,IT,19-01-2024,Consultant,Remote,Not Hired,0,0,Off-Campus,Converted to Full-time,Remote,Tech + HR
+S0009,William Walker,EEE,2025,Google,Core,16-08-2024,Software Engineer,Mumbai,Hired,23.8,4,Internship Offer,No Internship,Remote,Tech + HR
+S0010,Nicole Acosta,CSE,2023,Infosys,Core,16-05-2022,Analyst,USA,Not Hired,0,0,Off-Campus,Only Internship,International,Tech + HR
+S0011,Curtis Martinez,MECH,2025,Infosys,Core,08-01-2024,Design Engineer,Mumbai,Not Hired,0,0,Internship Offer,Only Internship,International,Tech + HR
+S0012,Thomas Little,CIVIL,2024,Infosys,Core,08-08-2023,Consultant,Bangalore,Not Hired,0,0,On-Campus,Converted to Full-time,Remote,Aptitude + Tech + HR
+S0013,Walter Rodriguez,ECE,2025,Accenture,IT,09-02-2025,Software Engineer,Hyderabad,Not Hired,0,0,On-Campus,No Internship,Domestic,Only HR
+S0014,Shannon Blackburn,MECH,2023,Infosys,Core,13-12-2022,Analyst,Pune,Hired,17.04,3,Off-Campus,Converted to Full-time,Remote,Only HR
+S0015,Elizabeth Gray,EEE,2023,Deloitte,Consulting,25-05-2023,Analyst,Mumbai,Not Hired,0,0,On-Campus,Converted to Full-time,International,Only HR
+S0016,Sarah Brown,MECH,2025,EY,IT,09-04-2024,Analyst,Chennai,Hired,11,1,Internship Offer,Only Internship,Remote,Aptitude + HR
+S0017,Amy Hunt,EEE,2024,Infosys,Core,19-04-2024,Analyst,Mumbai,Hired,3.53,2,Off-Campus,Only Internship,Domestic,Tech + HR
+S0018,Joseph Simpson,IT,2024,TCS,Consulting,17-03-2023,System Engineer,Delhi,Not Hired,0,0,Off-Campus,Only Internship,Domestic,Aptitude + HR
+S0019,Kim Stevenson,MECH,2023,TCS,Finance,10-08-2022,Consultant,USA,Not Hired,0,0,Internship Offer,No Internship,International,Aptitude + HR
+S0020,Charles Ellis,CSE,2022,EY,Finance,23-05-2022,Design Engineer,Hyderabad,Hired,8.75,5,On-Campus,Converted to Full-time,International,Only HR
+S0021,Kelly Brown,IT,2025,Deloitte,Finance,16-12-2024,Design Engineer,UK,Hired,13.35,5,Off-Campus,Only Internship,International,Only HR
+S0022,Paula Cross,CSE,2024,Wipro,Core,28-01-2023,System Engineer,Hyderabad,Hired,17.41,5,Off-Campus,No Internship,International,Tech + HR
+S0023,Jonathan Gardner,EEE,2025,EY,Core,30-04-2024,Developer,Pune,Not Hired,0,0,Internship Offer,Only Internship,Domestic,Only HR
+S0024,David Brown,ECE,2025,Microsoft,Finance,04-04-2024,Analyst,Pune,Not Hired,0,0,On-Campus,Only Internship,International,Only HR
+S0025,Eric Lynch,CIVIL,2023,Accenture,Finance,01-02-2022,Analyst,Remote,Hired,15.71,3,Off-Campus,Only Internship,International,Only HR
+S0026,Pamela Hernandez,EEE,2025,EY,IT,29-02-2024,System Engineer,Delhi,Not Hired,0,0,Internship Offer,Only Internship,Domestic,Aptitude + HR
+S0027,Joanne Duncan,EEE,2024,Google,IT,31-12-2023,Developer,Chennai,Not Hired,0,0,Off-Campus,Converted to Full-time,Domestic,Aptitude + HR
+S0028,Michael Singleton,CSE,2023,Wipro,IT,10-02-2022,Design Engineer,Remote,Not Hired,0,0,Internship Offer,Only Internship,International,Tech + HR
+S0029,Fred Smith,MECH,2022,Google,IT,21-10-2021,Developer,Remote,Hired,10.16,3,On-Campus,Only Internship,Domestic,Aptitude + Tech + HR
+S0030,Michael Martin,MECH,2022,Microsoft,Core,23-09-2021,Consultant,Hyderabad,Hired,23.15,2,Internship Offer,No Internship,International,Tech + HR
+S0031,Amy Pratt,EEE,2025,Amazon,Finance,24-09-2024,System Engineer,UK,Hired,11.7,2,On-Campus,Converted to Full-time,International,Aptitude + Tech + HR
+S0032,David Miller,CSE,2023,Google,Core,22-03-2022,Analyst,UK,Not Hired,0,0,Off-Campus,Converted to Full-time,Domestic,Aptitude + HR
+S0033,Janet Cochran,EEE,2023,Deloitte,Consulting,04-04-2023,Analyst,Remote,Not Hired,0,0,Off-Campus,Converted to Full-time,International,Aptitude + HR
+S0034,Christopher Chandler,EEE,2023,L&T,Finance,23-11-2022,Analyst,USA,Hired,16.71,5,Internship Offer,Only Internship,Domestic,Tech + HR
+S0035,Emily Suarez,EEE,2024,TCS,Consulting,27-02-2024,Design Engineer,Delhi,Hired,18.15,5,On-Campus,Converted to Full-time,Remote,Only HR
+S0036,Amber Dougherty,CIVIL,2023,L&T,Finance,10-03-2022,Analyst,USA,Not Hired,0,0,On-Campus,Converted to Full-time,Remote,Tech + HR
+S0037,John Mckinney,ECE,2025,Infosys,Finance,27-02-2024,Design Engineer,Mumbai,Hired,16.09,2,Off-Campus,No Internship,Remote,Tech + HR
+S0038,Pamela Lyons,CIVIL,2024,Deloitte,Consulting,05-02-2024,System Engineer,Hyderabad,Not Hired,0,0,Off-Campus,Converted to Full-time,International,Tech + HR
+S0039,Kristina Gross,ECE,2024,Infosys,Consulting,22-07-2023,Consultant,Hyderabad,Not Hired,0,0,Off-Campus,Converted to Full-time,International,Tech + HR
+S0040,Kyle Morrison,EEE,2024,Deloitte,IT,20-06-2024,System Engineer,Bangalore,Not Hired,0,0,Off-Campus,Converted to Full-time,Domestic,Aptitude + Tech + HR
+S0041,Julie Johnson,ECE,2022,Wipro,IT,08-01-2022,Analyst,Remote,Not Hired,0,0,On-Campus,Converted to Full-time,Domestic,Tech + HR
+S0042,Samuel Wood,IT,2023,EY,Consulting,09-01-2023,Analyst,Mumbai,Not Hired,0,0,On-Campus,No Internship,Domestic,Aptitude + Tech + HR
+S0043,John Larsen,CSE,2024,EY,Finance,05-11-2023,System Engineer,Pune,Not Hired,0,0,On-Campus,Converted to Full-time,Domestic,Tech + HR
+S0044,Robert Campbell,IT,2023,Microsoft,Finance,28-01-2023,Software Engineer,Pune,Hired,16.24,4,Off-Campus,Only Internship,Remote,Aptitude + Tech + HR
+S0045,Paul Harrington,IT,2024,Accenture,Consulting,10-07-2023,Consultant,USA,Hired,5.94,5,Off-Campus,Converted to Full-time,Remote,Only HR
+S0046,Rebecca Phillips,ECE,2023,Infosys,Consulting,20-08-2022,Design Engineer,Bangalore,Not Hired,0,0,Off-Campus,Only Internship,International,Aptitude + Tech + HR
+S0047,Erica Mitchell,ECE,2025,TCS,Consulting,23-06-2024,Analyst,Remote,Not Hired,0,0,Internship Offer,Converted to Full-time,Domestic,Aptitude + HR
+S0048,Jennifer Jones,ECE,2023,EY,IT,04-01-2022,Software Engineer,Remote,Not Hired,0,0,Off-Campus,Only Internship,Domestic,Aptitude + HR
+S0049,Kelly Salazar MD,CIVIL,2025,TCS,Finance,16-02-2024,Analyst,Mumbai,Hired,11.83,2,Internship Offer,No Internship,Domestic,Only HR
+S0050,Mary Jones,ECE,2023,Amazon,Consulting,04-05-2022,Developer,Pune,Hired,16.53,2,On-Campus,Only Internship,Remote,Tech + HR
+S0051,Leah Gibson,CIVIL,2024,Amazon,Core,29-04-2024,Analyst,Remote,Hired,12.91,5,On-Campus,Converted to Full-time,Domestic,Tech + HR
+S0052,Lindsey Bradley,ECE,2025,Deloitte,Core,17-02-2024,Analyst,Pune,Not Hired,0,0,On-Campus,Converted to Full-time,Remote,Tech + HR
+S0053,Susan Watson,IT,2022,L&T,Core,23-09-2021,System Engineer,Hyderabad,Hired,13.14,4,Off-Campus,No Internship,International,Only HR
+S0054,Carl Hammond,CIVIL,2025,Microsoft,Consulting,06-12-2024,Design Engineer,Chennai,Hired,6.21,3,Off-Campus,Converted to Full-time,Domestic,Aptitude + HR
+S0055,Nicholas Rosales,CIVIL,2022,TCS,Consulting,12-01-2022,Consultant,Remote,Not Hired,0,0,On-Campus,No Internship,Domestic,Aptitude + Tech + HR
+S0056,Martin Tyler,CSE,2024,EY,IT,08-03-2024,Software Engineer,Mumbai,Hired,16.88,3,Internship Offer,Only Internship,Domestic,Aptitude + HR
+S0057,Susan Lewis,EEE,2024,Accenture,Consulting,30-11-2023,System Engineer,Pune,Hired,21.72,3,Internship Offer,Converted to Full-time,Domestic,Aptitude + HR
+S0058,Tracy Martin,CIVIL,2023,Deloitte,Finance,08-07-2022,System Engineer,Delhi,Not Hired,0,0,Internship Offer,Converted to Full-time,Domestic,Aptitude + HR
+S0059,Melanie Allen,EEE,2024,Wipro,IT,13-06-2023,Consultant,Pune,Not Hired,0,0,Internship Offer,Converted to Full-time,Domestic,Aptitude + Tech + HR
+S0060,Joseph Anderson,CSE,2023,L&T,Core,18-02-2022,System Engineer,Delhi,Hired,7.94,2,On-Campus,Only Internship,Domestic,Only HR
+S0061,Jennifer Johnson,EEE,2024,Google,Core,06-06-2023,Analyst,Remote,Hired,20.48,3,On-Campus,Converted to Full-time,International,Tech + HR
+S0062,Mathew Kramer,CIVIL,2023,Infosys,Consulting,19-04-2022,Developer,Bangalore,Not Hired,0,0,On-Campus,Only Internship,International,Aptitude + HR
+S0063,Lauren Moore,IT,2023,L&T,Consulting,05-05-2023,System Engineer,Delhi,Not Hired,0,0,Off-Campus,Only Internship,Remote,Aptitude + Tech + HR
+S0064,Christian Davis,ECE,2025,Infosys,Finance,21-04-2024,Consultant,UK,Not Hired,0,0,Off-Campus,Converted to Full-time,International,Tech + HR
+S0065,Gina Nash,MECH,2025,Amazon,Finance,07-03-2025,Design Engineer,Bangalore,Not Hired,0,0,Off-Campus,Only Internship,International,Only HR
+S0066,Derrick Moore MD,CIVIL,2025,L&T,Consulting,21-05-2024,Design Engineer,Mumbai,Hired,16.75,1,On-Campus,Converted to Full-time,Domestic,Only HR
+S0067,Tracy Martin,IT,2024,Infosys,Finance,13-05-2023,Design Engineer,Mumbai,Hired,23.93,5,Off-Campus,Converted to Full-time,Domestic,Aptitude + Tech + HR
+S0068,Howard Davila,ECE,2022,Google,Consulting,16-07-2021,System Engineer,UK,Not Hired,0,0,On-Campus,No Internship,International,Tech + HR
+S0069,Jeffrey Jimenez,CSE,2024,TCS,Finance,16-11-2023,Developer,Remote,Not Hired,0,0,On-Campus,Only Internship,Domestic,Aptitude + HR
+S0070,Hannah Steele,ECE,2025,Infosys,IT,25-01-2024,Developer,Remote,Not Hired,0,0,On-Campus,Only Internship,International,Aptitude + HR
+S0071,Richard Santiago,MECH,2025,Infosys,IT,19-01-2024,Consultant,UK,Hired,7.5,2,On-Campus,Converted to Full-time,International,Aptitude + Tech + HR
+S0072,Patty Jackson,MECH,2023,Accenture,Consulting,03-11-2022,Design Engineer,Delhi,Hired,12.19,3,Off-Campus,No Internship,Remote,Tech + HR
+S0073,Willie Turner,ECE,2024,Microsoft,Core,24-10-2023,Analyst,USA,Not Hired,0,0,Internship Offer,Only Internship,Domestic,Aptitude + HR
+S0074,Luis Taylor,EEE,2025,Accenture,Consulting,15-11-2024,Consultant,Pune,Not Hired,0,0,Internship Offer,Converted to Full-time,International,Aptitude + Tech + HR
+S0075,Bryan Atkinson,EEE,2022,Infosys,IT,06-04-2022,System Engineer,Pune,Hired,19.42,2,Internship Offer,Only Internship,Remote,Only HR
+S0076,Jason Williams,EEE,2024,L&T,Consulting,04-02-2024,Design Engineer,Bangalore,Not Hired,0,0,Off-Campus,Only Internship,International,Aptitude + HR
+S0077,Tammy Harris MD,IT,2022,Wipro,Finance,10-11-2021,System Engineer,USA,Hired,9.65,3,Off-Campus,No Internship,Remote,Only HR
+S0078,Micheal Acosta,CIVIL,2022,Infosys,Core,14-01-2022,System Engineer,Chennai,Hired,12.9,5,On-Campus,No Internship,Remote,Only HR
+S0079,Robert Adams,ECE,2025,L&T,Consulting,17-01-2024,Design Engineer,Hyderabad,Not Hired,0,0,Internship Offer,Only Internship,Remote,Aptitude + HR
+S0080,Mark Barnes,IT,2025,Infosys,Core,12-04-2024,Analyst,Bangalore,Not Hired,0,0,Internship Offer,Only Internship,Remote,Only HR
+S0081,Douglas Cannon,IT,2022,Wipro,Core,30-03-2021,Design Engineer,Delhi,Not Hired,0,0,On-Campus,No Internship,International,Only HR
+S0082,Maureen Meyer,MECH,2025,EY,Core,07-03-2024,Design Engineer,Remote,Hired,16.72,3,On-Campus,Only Internship,Remote,Aptitude + Tech + HR
+S0083,Courtney Bennett,CSE,2023,Google,IT,14-07-2022,System Engineer,UK,Hired,16.68,3,Off-Campus,Converted to Full-time,Remote,Aptitude + HR
+S0084,Rebecca Miranda,EEE,2025,Deloitte,Consulting,26-05-2024,Analyst,USA,Not Hired,0,0,Off-Campus,Only Internship,International,Aptitude + Tech + HR
+S0085,Kathryn Lopez,EEE,2025,Infosys,Core,31-07-2024,Developer,USA,Hired,12.77,2,Off-Campus,Only Internship,Remote,Aptitude + HR
+S0086,Jessica Norris,ECE,2024,Deloitte,Consulting,10-06-2023,Developer,Chennai,Not Hired,0,0,On-Campus,Converted to Full-time,Domestic,Aptitude + HR
+S0087,Stacey Wilson,IT,2022,Amazon,Consulting,05-05-2021,System Engineer,UK,Hired,9.87,3,Internship Offer,Converted to Full-time,International,Aptitude + HR
+S0088,Lauren Davis,IT,2022,TCS,Consulting,22-03-2021,System Engineer,Bangalore,Hired,11.59,4,On-Campus,No Internship,International,Tech + HR
+S0089,Jennifer Thomas,MECH,2024,Infosys,Core,13-04-2024,Developer,Mumbai,Not Hired,0,0,On-Campus,No Internship,International,Tech + HR
+S0090,Randy Atkins,CIVIL,2024,Amazon,Finance,07-06-2024,Consultant,Bangalore,Hired,21.17,3,On-Campus,No Internship,International,Tech + HR
+S0091,Ashley Santana,EEE,2023,Accenture,Finance,02-02-2022,Analyst,Pune,Not Hired,0,0,On-Campus,Converted to Full-time,Remote,Tech + HR
+S0092,Jacqueline Evans MD,ECE,2024,Accenture,Core,28-06-2024,System Engineer,UK,Hired,24.19,3,Off-Campus,Only Internship,Remote,Aptitude + HR
+S0093,Kenneth Rivera,IT,2022,Amazon,Consulting,06-03-2022,System Engineer,Pune,Hired,11.91,3,On-Campus,No Internship,Domestic,Aptitude + Tech + HR
+S0094,Melinda Thompson,EEE,2023,Google,Finance,08-03-2023,Software Engineer,Chennai,Not Hired,0,0,On-Campus,No Internship,Domestic,Only HR
+S0095,Laurie Mccoy,ECE,2025,Google,IT,13-12-2024,System Engineer,UK,Not Hired,0,0,Off-Campus,Converted to Full-time,International,Tech + HR
+S0096,Michael Thompson,MECH,2023,Google,Core,12-11-2022,Developer,Remote,Hired,22.18,2,Off-Campus,Converted to Full-time,Remote,Tech + HR
+S0097,Adam Padilla,ECE,2023,Microsoft,Finance,23-10-2022,System Engineer,Pune,Not Hired,0,0,Off-Campus,Converted to Full-time,Remote,Only HR
+S0098,Dakota Jones,EEE,2023,TCS,Consulting,27-01-2023,System Engineer,Chennai,Not Hired,0,0,Off-Campus,No Internship,International,Aptitude + HR
+S0099,Heather Martin,CIVIL,2023,TCS,IT,17-03-2023,Software Engineer,Remote,Not Hired,0,0,Off-Campus,Only Internship,Domestic,Only HR
+S0100,Michelle Patterson,CSE,2023,Microsoft,Core,11-05-2022,Design Engineer,Delhi,Not Hired,0,0,Off-Campus,No Internship,Remote,Aptitude + Tech + HR
+S0101,Christopher Evans,ECE,2024,Amazon,Consulting,05-01-2023,Design Engineer,UK,Not Hired,0,0,Internship Offer,Converted to Full-time,Remote,Only HR
+S0102,Shane Clarke,ECE,2023,Google,Finance,09-07-2022,Analyst,Pune,Hired,12.13,4,On-Campus,No Internship,International,Aptitude + HR
+S0103,Anne Bradshaw,CSE,2022,EY,Core,23-09-2021,Consultant,Delhi,Not Hired,0,0,On-Campus,Converted to Full-time,International,Tech + HR
+S0104,Nicholas Whitney,IT,2024,Infosys,Finance,02-01-2024,System Engineer,UK,Not Hired,0,0,Internship Offer,Only Internship,Remote,Tech + HR
+S0105,Joseph Jackson,IT,2023,EY,IT,25-10-2022,Design Engineer,Bangalore,Not Hired,0,0,On-Campus,No Internship,Remote,Tech + HR
+S0106,Mark Mccormick Jr.,CIVIL,2023,Deloitte,IT,07-02-2023,Consultant,Pune,Not Hired,0,0,Off-Campus,Only Internship,Remote,Tech + HR
+S0107,Rita Miller,CSE,2022,EY,IT,30-06-2021,System Engineer,Hyderabad,Not Hired,0,0,Off-Campus,Only Internship,International,Aptitude + HR
+S0108,Brett Rojas,IT,2022,TCS,Finance,28-01-2022,Analyst,Remote,Not Hired,0,0,On-Campus,No Internship,Remote,Only HR
+S0109,Andrew Stewart,MECH,2024,Accenture,IT,20-05-2023,Design Engineer,USA,Hired,18.86,5,Off-Campus,Converted to Full-time,Remote,Aptitude + Tech + HR
+S0110,Derrick Taylor,IT,2025,EY,IT,07-06-2024,System Engineer,Mumbai,Not Hired,0,0,Internship Offer,Converted to Full-time,Domestic,Aptitude + HR
+S0111,Jennifer Snyder,CSE,2023,TCS,Core,06-05-2023,Developer,Delhi,Hired,19.4,4,Internship Offer,No Internship,International,Aptitude + Tech + HR
+S0112,Amanda Lawrence,CIVIL,2024,TCS,IT,19-06-2024,Design Engineer,Hyderabad,Not Hired,0,0,On-Campus,Only Internship,Domestic,Tech + HR
+S0113,Cassidy Walker,MECH,2025,Infosys,Finance,25-02-2025,Consultant,USA,Hired,22.65,4,Internship Offer,No Internship,Domestic,Only HR
+S0114,Hannah Schultz,ECE,2023,Google,IT,26-07-2022,Software Engineer,USA,Hired,20.12,4,Off-Campus,No Internship,Domestic,Aptitude + Tech + HR
+S0115,Kendra Kemp,IT,2025,Wipro,Core,21-06-2025,Design Engineer,Chennai,Hired,3.26,4,On-Campus,Converted to Full-time,International,Aptitude + HR
+S0116,Jennifer Graves,EEE,2024,Google,Core,25-06-2023,Developer,Bangalore,Hired,13.05,3,Off-Campus,Converted to Full-time,International,Only HR
+S0117,Matthew Reyes,MECH,2024,EY,Finance,01-07-2023,Software Engineer,Remote,Not Hired,0,0,On-Campus,Only Internship,Domestic,Only HR
+S0118,Carlos Wallace,EEE,2023,L&T,Core,26-09-2022,Developer,Mumbai,Hired,4.58,3,On-Campus,Converted to Full-time,Domestic,Aptitude + HR
+S0119,Karla Montoya,IT,2024,EY,Core,24-02-2024,System Engineer,Mumbai,Not Hired,0,0,Off-Campus,Converted to Full-time,Domestic,Aptitude + Tech + HR
+S0120,Joel Robinson,CIVIL,2024,Wipro,Consulting,27-12-2023,Consultant,Mumbai,Not Hired,0,0,On-Campus,Only Internship,Remote,Aptitude + Tech + HR
+S0121,Shannon Price,MECH,2024,Amazon,Finance,03-06-2023,Design Engineer,Pune,Hired,14.6,3,Off-Campus,Only Internship,Remote,Only HR
+S0122,Robert Good,CSE,2024,Wipro,IT,01-08-2023,Consultant,Bangalore,Not Hired,0,0,Internship Offer,Only Internship,International,Aptitude + Tech + HR
+S0123,Shannon Rodriguez,ECE,2023,L&T,Finance,01-08-2022,Design Engineer,Hyderabad,Not Hired,0,0,Off-Campus,Converted to Full-time,Remote,Aptitude + HR
+S0124,Adrian Chapman,EEE,2023,Amazon,Consulting,02-01-2023,System Engineer,Delhi,Not Hired,0,0,On-Campus,Only Internship,International,Aptitude + Tech + HR
+S0125,Christine Mcknight,EEE,2022,Accenture,Consulting,22-05-2021,Analyst,Bangalore,Not Hired,0,0,Off-Campus,No Internship,International,Only HR
+S0126,Kyle Griffith,MECH,2022,Microsoft,Core,16-07-2021,System Engineer,UK,Not Hired,0,0,Off-Campus,Only Internship,Domestic,Aptitude + HR
+S0127,Melissa Flores,IT,2024,Deloitte,Consulting,13-03-2023,Software Engineer,Remote,Hired,8.42,2,On-Campus,Converted to Full-time,International,Aptitude + Tech + HR
+S0128,Timothy Ramirez,CSE,2025,TCS,IT,02-06-2025,Design Engineer,Chennai,Hired,4.34,2,On-Campus,Only Internship,Domestic,Aptitude + HR
+S0129,Kenneth Kelley,IT,2025,Wipro,Finance,17-05-2025,Software Engineer,Mumbai,Not Hired,0,0,On-Campus,No Internship,Domestic,Aptitude + HR
+S0130,Emily Ho,ECE,2023,Google,Consulting,15-01-2023,System Engineer,Remote,Hired,15.76,3,Off-Campus,Converted to Full-time,International,Only HR
+S0131,Wayne Cardenas,CIVIL,2024,Google,Consulting,28-05-2024,System Engineer,Mumbai,Not Hired,0,0,Internship Offer,No Internship,Remote,Tech + HR
+S0132,Billy Allison,CIVIL,2025,L&T,Consulting,02-03-2024,Analyst,Delhi,Hired,12.98,1,Internship Offer,Converted to Full-time,Domestic,Aptitude + HR
+S0133,Michael Adams,CSE,2024,Accenture,Finance,01-11-2023,Design Engineer,UK,Not Hired,0,0,On-Campus,Only Internship,International,Only HR
+S0134,Adam Cochran,CIVIL,2024,Infosys,Core,03-01-2023,Analyst,Hyderabad,Hired,17.79,4,Off-Campus,No Internship,Remote,Tech + HR
+S0135,Denise Goodwin,CIVIL,2022,EY,Finance,15-02-2022,Design Engineer,UK,Not Hired,0,0,On-Campus,Converted to Full-time,International,Aptitude + Tech + HR
+S0136,Maurice Fox,EEE,2024,L&T,Consulting,29-01-2024,Software Engineer,UK,Hired,6.31,3,Off-Campus,No Internship,Remote,Aptitude + Tech + HR
+S0137,Andrew Lawrence,EEE,2025,Google,Core,18-12-2024,Developer,Hyderabad,Not Hired,0,0,On-Campus,No Internship,International,Aptitude + Tech + HR
+S0138,Teresa Soto,IT,2022,TCS,Finance,24-07-2021,Design Engineer,UK,Hired,17.91,2,On-Campus,Only Internship,Domestic,Aptitude + Tech + HR
+S0139,Charles Brady,CIVIL,2024,Deloitte,Finance,02-07-2023,Developer,Delhi,Hired,6.46,1,Internship Offer,Converted to Full-time,Domestic,Only HR
+S0140,Kimberly Pollard,IT,2024,Accenture,Finance,01-02-2023,Consultant,Chennai,Not Hired,0,0,Internship Offer,No Internship,International,Aptitude + Tech + HR
+S0141,Levi Harding,ECE,2025,Deloitte,Core,03-03-2025,System Engineer,Remote,Not Hired,0,0,Off-Campus,Only Internship,Domestic,Tech + HR
+S0142,Jordan Vaughan,IT,2025,Amazon,Consulting,23-07-2024,Analyst,Remote,Hired,3.36,3,On-Campus,Converted to Full-time,Domestic,Only HR
+S0143,David Chang,EEE,2025,Wipro,Consulting,26-07-2024,Analyst,Bangalore,Not Hired,0,0,Off-Campus,Converted to Full-time,Remote,Only HR
+S0144,Diana Woods,ECE,2022,EY,IT,14-08-2021,Design Engineer,Pune,Hired,5.43,3,On-Campus,No Internship,International,Aptitude + HR
+S0145,William Ray,CSE,2024,Amazon,IT,04-01-2023,Developer,Chennai,Hired,24.47,2,Off-Campus,Converted to Full-time,Domestic,Only HR
+S0146,Frank Weber,IT,2022,Google,Finance,05-09-2021,Analyst,Delhi,Hired,5.63,2,Off-Campus,Only Internship,Remote,Only HR
+S0147,Michael Campbell,CIVIL,2024,Google,Core,17-04-2024,System Engineer,Delhi,Hired,7.98,3,Off-Campus,Converted to Full-time,Remote,Aptitude + HR
+S0148,Mary Allen,ECE,2023,Wipro,Core,21-01-2022,Design Engineer,Bangalore,Not Hired,0,0,On-Campus,Converted to Full-time,Remote,Tech + HR
+S0149,Mark Simpson,CSE,2023,L&T,Consulting,05-01-2023,Consultant,Remote,Not Hired,0,0,Internship Offer,No Internship,International,Aptitude + HR
+S0150,Kimberly Fernandez,IT,2024,TCS,Finance,28-07-2023,Developer,Chennai,Not Hired,0,0,Off-Campus,No Internship,International,Tech + HR
+S0151,Sarah Farmer,CSE,2025,Google,Finance,11-03-2024,Developer,UK,Not Hired,0,0,Off-Campus,No Internship,Remote,Aptitude + Tech + HR
+S0152,Victoria Durham,IT,2024,Google,Core,15-04-2024,Consultant,Mumbai,Not Hired,0,0,Off-Campus,Converted to Full-time,Remote,Tech + HR
+S0153,Erin Savage DVM,IT,2023,Amazon,Consulting,16-04-2023,Design Engineer,Pune,Not Hired,0,0,Internship Offer,Converted to Full-time,International,Only HR
+S0154,Thomas Richardson DDS,EEE,2022,Deloitte,Core,13-04-2022,Analyst,Chennai,Not Hired,0,0,Off-Campus,Converted to Full-time,International,Only HR
+S0155,John Aguirre,ECE,2025,Wipro,Finance,27-05-2024,Software Engineer,Hyderabad,Hired,21.82,4,Internship Offer,Only Internship,International,Aptitude + HR
+S0156,Mr. Thomas Jackson,CIVIL,2024,EY,Core,12-02-2024,Design Engineer,Remote,Hired,10.83,2,Off-Campus,Only Internship,Remote,Aptitude + HR
+S0157,Michael Harper,IT,2025,Google,Consulting,06-06-2024,Consultant,Remote,Hired,4.13,1,Internship Offer,Converted to Full-time,International,Aptitude + Tech + HR
+S0158,Julie Smith,ECE,2024,Deloitte,Core,18-06-2024,Design Engineer,USA,Not Hired,0,0,On-Campus,Only Internship,Domestic,Aptitude + Tech + HR
+S0159,Sean Watson,EEE,2023,Deloitte,Consulting,07-02-2022,Developer,Delhi,Hired,5.64,5,Off-Campus,Converted to Full-time,Domestic,Only HR
+S0160,Anthony Martin,CSE,2024,Infosys,IT,30-06-2023,Software Engineer,Chennai,Not Hired,0,0,Off-Campus,No Internship,Remote,Only HR
+S0161,Kelly Miranda,CSE,2023,Microsoft,Core,25-06-2023,Design Engineer,Bangalore,Hired,6.77,2,Off-Campus,Only Internship,International,Tech + HR
+S0162,Brandy Mitchell,MECH,2022,Infosys,Consulting,24-09-2021,Developer,USA,Not Hired,0,0,On-Campus,Only Internship,International,Aptitude + Tech + HR
+S0163,Mark Baird,IT,2023,Amazon,Consulting,20-03-2022,Developer,USA,Not Hired,0,0,On-Campus,No Internship,International,Aptitude + Tech + HR
+S0164,Anthony Zhang,ECE,2023,L&T,Core,11-06-2023,System Engineer,USA,Not Hired,0,0,On-Campus,Only Internship,International,Tech + HR
+S0165,Diane Andrews,CSE,2025,Google,IT,06-01-2024,Analyst,Hyderabad,Hired,7.08,4,Internship Offer,Converted to Full-time,Remote,Tech + HR
+S0166,Blake Jones,ECE,2024,Google,Finance,25-01-2023,Developer,Mumbai,Hired,20.39,4,Off-Campus,No Internship,Remote,Aptitude + HR
+S0167,Patrick Moyer,IT,2022,Google,Consulting,07-09-2021,Developer,Pune,Not Hired,0,0,Off-Campus,Only Internship,International,Aptitude + HR
+S0168,Jonathan Martin,EEE,2023,Microsoft,IT,28-04-2023,Software Engineer,USA,Not Hired,0,0,On-Campus,No Internship,International,Only HR
+S0169,Teresa George,EEE,2024,EY,IT,19-08-2023,Software Engineer,USA,Hired,24.37,2,On-Campus,Converted to Full-time,Remote,Only HR
+S0170,Ann Orr,IT,2022,Amazon,IT,13-06-2021,Software Engineer,Bangalore,Not Hired,0,0,Off-Campus,Converted to Full-time,Domestic,Tech + HR
+S0171,Parker Wright,MECH,2023,Amazon,Consulting,16-02-2022,Consultant,UK,Not Hired,0,0,Off-Campus,No Internship,Domestic,Only HR
+S0172,Marcus Williams,IT,2023,EY,Consulting,28-12-2022,Software Engineer,Hyderabad,Hired,24.85,3,Internship Offer,Converted to Full-time,Domestic,Only HR
+S0173,Ariel Salazar,IT,2025,Deloitte,Finance,06-01-2025,Consultant,Chennai,Not Hired,0,0,On-Campus,No Internship,Domestic,Only HR
+S0174,Kevin Bauer,CSE,2025,Deloitte,IT,02-01-2024,Developer,Delhi,Hired,8.79,4,Internship Offer,Converted to Full-time,Domestic,Tech + HR
+S0175,Thomas Shelton,MECH,2024,Infosys,Finance,03-03-2024,Software Engineer,Hyderabad,Hired,3.36,4,On-Campus,No Internship,International,Aptitude + Tech + HR
+S0176,Anna Mcbride,MECH,2024,Accenture,Core,20-01-2024,Developer,Hyderabad,Hired,9.93,5,Internship Offer,Only Internship,Remote,Aptitude + HR
+S0177,Joshua Lynch,EEE,2023,Infosys,Finance,08-10-2022,Analyst,Bangalore,Hired,24.84,3,Internship Offer,Converted to Full-time,Remote,Aptitude + Tech + HR
+S0178,Jason Bennett,CIVIL,2025,Google,Consulting,25-02-2025,Software Engineer,Hyderabad,Not Hired,0,0,Internship Offer,No Internship,International,Tech + HR
+S0179,Anna Anderson,ECE,2025,EY,IT,28-03-2025,Design Engineer,Pune,Not Hired,0,0,Internship Offer,No Internship,International,Aptitude + Tech + HR
+S0180,John Lee,CIVIL,2024,Infosys,IT,09-07-2023,Developer,Chennai,Not Hired,0,0,On-Campus,No Internship,Remote,Only HR
+S0181,Deborah Rosales,CSE,2023,Wipro,Finance,05-06-2022,Analyst,Chennai,Hired,21.31,1,On-Campus,Only Internship,International,Aptitude + Tech + HR
+S0182,Amanda Allen,CIVIL,2024,Infosys,Consulting,11-06-2024,Design Engineer,Remote,Not Hired,0,0,On-Campus,No Internship,Domestic,Tech + HR
+S0183,Molly Campbell,CIVIL,2022,Amazon,Core,13-09-2021,Developer,Remote,Not Hired,0,0,On-Campus,Converted to Full-time,Domestic,Aptitude + Tech + HR
+S0184,Phyllis Hamilton,MECH,2022,Microsoft,Finance,14-03-2021,Software Engineer,Hyderabad,Hired,23.69,2,Off-Campus,No Internship,International,Aptitude + Tech + HR
+S0185,Cindy Mcdonald,CIVIL,2025,EY,IT,19-02-2025,Developer,Bangalore,Not Hired,0,0,On-Campus,Only Internship,Domestic,Tech + HR
+S0186,Richard Graham,CSE,2024,TCS,Finance,29-12-2023,Developer,USA,Hired,22.62,2,Off-Campus,No Internship,Remote,Only HR
+S0187,Jose Harvey,IT,2024,Deloitte,Core,10-04-2023,Design Engineer,Mumbai,Hired,23.96,2,Internship Offer,Only Internship,International,Aptitude + HR
+S0188,Chelsea Wong,MECH,2023,Deloitte,Finance,26-05-2023,Analyst,Delhi,Hired,22.57,2,Internship Offer,Converted to Full-time,International,Only HR
+S0189,Scott Porter,EEE,2023,Microsoft,Consulting,09-01-2023,System Engineer,USA,Not Hired,0,0,Off-Campus,Converted to Full-time,Remote,Aptitude + HR
+S0190,Stephanie Nicholson,IT,2024,Deloitte,Consulting,19-01-2024,Design Engineer,Mumbai,Not Hired,0,0,On-Campus,Converted to Full-time,Remote,Tech + HR
+S0191,Brittany Quinn,IT,2022,Google,Consulting,26-01-2022,Consultant,Hyderabad,Not Hired,0,0,Off-Campus,Converted to Full-time,International,Only HR
+S0192,Kelsey Diaz,MECH,2023,Infosys,Consulting,06-10-2022,Consultant,Hyderabad,Not Hired,0,0,On-Campus,Converted to Full-time,International,Aptitude + HR
+S0193,Katie Richmond,IT,2023,TCS,Finance,08-11-2022,Software Engineer,Remote,Not Hired,0,0,Internship Offer,No Internship,Domestic,Only HR
+S0194,Monica Williams,CIVIL,2022,Accenture,Consulting,31-08-2021,Developer,Remote,Not Hired,0,0,Internship Offer,Converted to Full-time,International,Aptitude + Tech + HR
+S0195,Makayla Chavez,MECH,2024,Amazon,IT,14-01-2023,Developer,Chennai,Hired,9.07,2,On-Campus,Converted to Full-time,International,Tech + HR
+S0196,Antonio Norton,EEE,2022,Deloitte,Consulting,07-03-2022,Design Engineer,Pune,Not Hired,0,0,On-Campus,No Internship,International,Tech + HR
+S0197,Audrey Green,ECE,2023,Deloitte,Core,13-02-2022,Design Engineer,Hyderabad,Not Hired,0,0,On-Campus,Converted to Full-time,International,Aptitude + Tech + HR
+S0198,Stephanie Carter,CSE,2023,Google,Finance,15-03-2022,Analyst,Bangalore,Not Hired,0,0,Off-Campus,Only Internship,Domestic,Only HR
+S0199,Michael Phillips,EEE,2024,Infosys,Consulting,17-09-2023,System Engineer,Chennai,Not Hired,0,0,On-Campus,No Internship,Domestic,Only HR
+S0200,Lisa Mullins,MECH,2025,Wipro,Finance,25-07-2024,Developer,Chennai,Not Hired,0,0,Internship Offer,Only Internship,Domestic,Aptitude + HR
